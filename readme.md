@@ -139,7 +139,7 @@ Choose the installation instructions corresponding to your operating system.
 3. Execute:
 
    ```bash
-   sudo dnf install ./OverlayAssistant-2.3.3-x64.rpm
+   sudo dnf install ./OverlayAssistant-2.3.6-x64.rpm
    ```
 
 4. Once installation is complete, launch Overlay Assistant.
