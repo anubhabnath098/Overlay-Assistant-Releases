@@ -12,18 +12,18 @@ The application supports multiple Gemini models, real-time audio transcription t
 
 ---
 
-## Latest Release — v2.3.3
+## Latest Release — v2.3.6
 
-**Released: November 23, 2026**
+**Released: December 17, 2026**
 
 Download the appropriate version for your operating system.
 
 | Operating System | Package | Download |
 |---|---|---|
-| Windows (64-bit) | `.exe` | [Download for Windows](https://github.com/anubhabnath098/Overlay-Assistant-Releases/releases/download/v2.3.3/OverlayAssistantSetup-2.3.3-x64.exe) |
-| Linux (64-bit) | `.AppImage` | [Download AppImage](https://github.com/anubhabnath098/Overlay-Assistant-Releases/releases/download/v2.3.3/OverlayAssistant-2.3.3-x64.AppImage) |
-| Ubuntu / Debian (64-bit) | `.deb` | [Download DEB](https://github.com/anubhabnath098/Overlay-Assistant-Releases/releases/download/v2.3.3/OverlayAssistant-2.3.3-x64.deb) |
-| Fedora / RHEL (64-bit) | `.rpm` | [Download RPM](https://github.com/anubhabnath098/Overlay-Assistant-Releases/releases/download/v2.3.3/OverlayAssistant-2.3.3-x64.rpm) |
+| Windows (64-bit) | `.exe` | [Download for Windows](https://github.com/anubhabnath098/Overlay-Assistant-Releases/releases/download/v2.3.6/OverlayAssistantSetup-2.3.6-x64.exe) |
+| Linux (64-bit) | `.AppImage` | [Download AppImage](https://github.com/anubhabnath098/Overlay-Assistant-Releases/releases/download/v2.3.6/OverlayAssistant-2.3.6-x64.AppImage) |
+| Ubuntu / Debian (64-bit) | `.deb` | [Download DEB](https://github.com/anubhabnath098/Overlay-Assistant-Releases/releases/download/v2.3.6/OverlayAssistant-2.3.6-x64.deb) |
+| Fedora / RHEL (64-bit) | `.rpm` | [Download RPM](https://github.com/anubhabnath098/Overlay-Assistant-Releases/releases/download/v2.3.6/OverlayAssistant-2.3.6-x64.rpm) |
 
 **Other release resources:**
 
@@ -127,7 +127,7 @@ Choose the installation instructions corresponding to your operating system.
 3. Execute the following command:
 
    ```bash
-   sudo apt install ./OverlayAssistant-2.3.3-x64.deb
+   sudo apt install ./OverlayAssistant-2.3.6-x64.deb
    ```
 
 4. Once installation is complete, launch Overlay Assistant.
@@ -151,13 +151,13 @@ Choose the installation instructions corresponding to your operating system.
 3. Grant execution permissions:
 
    ```bash
-   chmod +x OverlayAssistant-2.3.3-x64.AppImage
+   chmod +x OverlayAssistant-2.3.6-x64.AppImage
    ```
 
 4. Launch the application:
 
    ```bash
-   ./OverlayAssistant-2.3.3-x64.AppImage
+   ./OverlayAssistant-2.3.6-x64.AppImage
    ```
 
 ---
